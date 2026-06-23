@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* Bio Eco-Friendly Nature Green & White themed design dictionary */
+  --color-brand-light-primary: #F7FAF7;
+  --color-brand-light-secondary: #EBF2EB;
+  --color-brand-light-text: #112415;
+  
+  --color-brand-dark-primary: #0B130C;
+  --color-brand-dark-secondary: #152217;
+  --color-brand-dark-text: #FFFFFF;
+  
+  --color-tech-start: #1E4620;
+  --color-tech-end: #437A47;
+  --color-health-start: #235226;
+  --color-health-end: #4C8E51;
+  --color-skills-start: #2A5D2F;
+  --color-skills-end: #61A367;
+  --color-arts-start: #35733C;
+  --color-arts-end: #83BD88;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-ping-slow: ping-slow 3s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1.5deg); }
+}
+
+@keyframes ping-slow {
+  75%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Custom UI elements */
+.font-serif-heading {
+  font-family: var(--font-serif);
+}
+
+.font-mono-data {
+  font-family: var(--font-mono);
+}
